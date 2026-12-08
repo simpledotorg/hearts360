@@ -1,0 +1,10 @@
+{
+  "import_export_version": 3,
+  "source_key": "your_source_key",
+  "source_h360tk_version": "external",
+  "includeIndicators": [
+    "screening.raised_bp",
+    "screening.screened",
+    "screening.starter_medicine"
+  ]
+}
